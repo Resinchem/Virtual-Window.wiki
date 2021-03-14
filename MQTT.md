@@ -1,5 +1,5 @@
 ## Controlling the Window with MQTT
-MQTT can be used to select a particular camera or video.  In addition, MQTT can be used to change modes and put the window into loop or single mode.
+MQTT can be used to select a particular camera or video.  In addition, MQTT can be used to change modes and put the window into loop or single mode. Obviously, you must have a defined MQTT broker and this broker must be reachable by the Raspberry Pi/Python application on your network.
 
 ### Topic
 By default, the Python application subscribes to the MQTT topic ```winpi/window/cmnd```. You may modify this topic by editing the Python application and changing the ```mqtt_topic = "winpi/window/cmnd"``` to your desired topic.
